@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+
+# Credentials
+.env
+.env.*
+.cdsapirc
+.adsapirc
+*.pem
+*.key
+
+# Research datasets and generated outputs
+/data/
+/results/
+/validation/
+*.nc
+*.nc4
+*.zip
+
+# Unpublished manuscript
+manuscript.tex
